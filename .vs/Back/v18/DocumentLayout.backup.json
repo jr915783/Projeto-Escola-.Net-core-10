@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\junior\\Desktop\\Back\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C50F95EC-6311-47DE-A31B-A51F27CFD8B4}|src\\Api\\Api.csproj|c:\\users\\junior\\desktop\\back\\src\\api\\controllers\\escolacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C50F95EC-6311-47DE-A31B-A51F27CFD8B4}|src\\Api\\Api.csproj|solutionrelative:src\\api\\controllers\\escolacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C50F95EC-6311-47DE-A31B-A51F27CFD8B4}|src\\Api\\Api.csproj|c:\\users\\junior\\desktop\\back\\src\\api\\controllers\\alunocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C50F95EC-6311-47DE-A31B-A51F27CFD8B4}|src\\Api\\Api.csproj|solutionrelative:src\\api\\controllers\\alunocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F08C970-7647-4844-9948-856C05664435}|src\\Application\\Application.csproj|c:\\users\\junior\\desktop\\back\\src\\application\\services\\alunoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F08C970-7647-4844-9948-856C05664435}|src\\Application\\Application.csproj|solutionrelative:src\\application\\services\\alunoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C50F95EC-6311-47DE-A31B-A51F27CFD8B4}|src\\Api\\Api.csproj|c:\\users\\junior\\desktop\\back\\src\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C50F95EC-6311-47DE-A31B-A51F27CFD8B4}|src\\Api\\Api.csproj|solutionrelative:src\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F08C970-7647-4844-9948-856C05664435}|src\\Application\\Application.csproj|c:\\users\\junior\\desktop\\back\\src\\application\\services\\escolaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F08C970-7647-4844-9948-856C05664435}|src\\Application\\Application.csproj|solutionrelative:src\\application\\services\\escolaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2CF88D6-5FEA-4D42-AE96-715697598351}|src\\Domain\\Domain.csproj|c:\\users\\junior\\desktop\\back\\src\\domain\\interfaces\\iescolarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2CF88D6-5FEA-4D42-AE96-715697598351}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\interfaces\\iescolarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403DD6D9-A96D-4165-B5CD-E9639B074D30}|src\\Infrastructure\\Infrastructure.csproj|c:\\users\\junior\\desktop\\back\\src\\infrastructure\\repositories\\escolarepositorymemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403DD6D9-A96D-4165-B5CD-E9639B074D30}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\repositories\\escolarepositorymemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{403DD6D9-A96D-4165-B5CD-E9639B074D30}|src\\Infrastructure\\Infrastructure.csproj|c:\\users\\junior\\desktop\\back\\src\\infrastructure\\repositories\\alunorepositorymemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{403DD6D9-A96D-4165-B5CD-E9639B074D30}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\repositories\\alunorepositorymemory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2CF88D6-5FEA-4D42-AE96-715697598351}|src\\Domain\\Domain.csproj|c:\\users\\junior\\desktop\\back\\src\\domain\\interfaces\\ialunorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2CF88D6-5FEA-4D42-AE96-715697598351}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\interfaces\\ialunorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\junior\\Desktop\\Back\\src\\Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Api\\Program.cs",
+              "ToolTip": "C:\\Users\\junior\\Desktop\\Back\\src\\Api\\Program.cs",
+              "RelativeToolTip": "src\\Api\\Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAADgvzsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T01:41:30.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlunoController.cs",
+              "DocumentMoniker": "C:\\Users\\junior\\Desktop\\Back\\src\\Api\\Controllers\\AlunoController.cs",
+              "RelativeDocumentMoniker": "src\\Api\\Controllers\\AlunoController.cs",
+              "ToolTip": "C:\\Users\\junior\\Desktop\\Back\\src\\Api\\Controllers\\AlunoController.cs",
+              "RelativeToolTip": "src\\Api\\Controllers\\AlunoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAjwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T18:42:08.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EscolaController.cs",
+              "DocumentMoniker": "C:\\Users\\junior\\Desktop\\Back\\src\\Api\\Controllers\\EscolaController.cs",
+              "RelativeDocumentMoniker": "src\\Api\\Controllers\\EscolaController.cs",
+              "ToolTip": "C:\\Users\\junior\\Desktop\\Back\\src\\Api\\Controllers\\EscolaController.cs",
+              "RelativeToolTip": "src\\Api\\Controllers\\EscolaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T21:07:02.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AlunoService.cs",
+              "DocumentMoniker": "C:\\Users\\junior\\Desktop\\Back\\src\\Application\\Services\\AlunoService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Services\\AlunoService.cs",
+              "ToolTip": "C:\\Users\\junior\\Desktop\\Back\\src\\Application\\Services\\AlunoService.cs",
+              "RelativeToolTip": "src\\Application\\Services\\AlunoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T12:48:58.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEscolaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\junior\\Desktop\\Back\\src\\Domain\\Interfaces\\IEscolaRepository.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Interfaces\\IEscolaRepository.cs",
+              "ToolTip": "C:\\Users\\junior\\Desktop\\Back\\src\\Domain\\Interfaces\\IEscolaRepository.cs",
+              "RelativeToolTip": "src\\Domain\\Interfaces\\IEscolaRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T23:11:04.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EscolaService.cs",
+              "DocumentMoniker": "C:\\Users\\junior\\Desktop\\Back\\src\\Application\\Services\\EscolaService.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Services\\EscolaService.cs",
+              "ToolTip": "C:\\Users\\junior\\Desktop\\Back\\src\\Application\\Services\\EscolaService.cs",
+              "RelativeToolTip": "src\\Application\\Services\\EscolaService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvyIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T13:07:53.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AlunoRepositoryMemory.cs",
+              "DocumentMoniker": "C:\\Users\\junior\\Desktop\\Back\\src\\Infrastructure\\Repositories\\AlunoRepositoryMemory.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Repositories\\AlunoRepositoryMemory.cs",
+              "ToolTip": "C:\\Users\\junior\\Desktop\\Back\\src\\Infrastructure\\Repositories\\AlunoRepositoryMemory.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Repositories\\AlunoRepositoryMemory.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T13:01:30.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EscolaRepositoryMemory.cs",
+              "DocumentMoniker": "C:\\Users\\junior\\Desktop\\Back\\src\\Infrastructure\\Repositories\\EscolaRepositoryMemory.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Repositories\\EscolaRepositoryMemory.cs",
+              "ToolTip": "C:\\Users\\junior\\Desktop\\Back\\src\\Infrastructure\\Repositories\\EscolaRepositoryMemory.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Repositories\\EscolaRepositoryMemory.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T23:11:51.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAlunoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\junior\\Desktop\\Back\\src\\Domain\\Interfaces\\IAlunoRepository.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Interfaces\\IAlunoRepository.cs",
+              "ToolTip": "C:\\Users\\junior\\Desktop\\Back\\src\\Domain\\Interfaces\\IAlunoRepository.cs",
+              "RelativeToolTip": "src\\Domain\\Interfaces\\IAlunoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T12:53:11.31Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

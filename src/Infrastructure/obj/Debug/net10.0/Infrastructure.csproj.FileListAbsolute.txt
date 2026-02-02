@@ -1,0 +1,15 @@
+C:\Users\junior\Desktop\Back\src\Infrastructure\bin\Debug\net10.0\Infrastructure.deps.json
+C:\Users\junior\Desktop\Back\src\Infrastructure\bin\Debug\net10.0\Infrastructure.dll
+C:\Users\junior\Desktop\Back\src\Infrastructure\bin\Debug\net10.0\Infrastructure.pdb
+C:\Users\junior\Desktop\Back\src\Infrastructure\bin\Debug\net10.0\Domain.dll
+C:\Users\junior\Desktop\Back\src\Infrastructure\bin\Debug\net10.0\Domain.pdb
+C:\Users\junior\Desktop\Back\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\junior\Desktop\Back\src\Infrastructure\obj\Debug\net10.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\junior\Desktop\Back\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\junior\Desktop\Back\src\Infrastructure\obj\Debug\net10.0\Infrastructure.AssemblyInfo.cs
+C:\Users\junior\Desktop\Back\src\Infrastructure\obj\Debug\net10.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\junior\Desktop\Back\src\Infrastructure\obj\Debug\net10.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\junior\Desktop\Back\src\Infrastructure\obj\Debug\net10.0\Infrastructure.dll
+C:\Users\junior\Desktop\Back\src\Infrastructure\obj\Debug\net10.0\refint\Infrastructure.dll
+C:\Users\junior\Desktop\Back\src\Infrastructure\obj\Debug\net10.0\Infrastructure.pdb
+C:\Users\junior\Desktop\Back\src\Infrastructure\obj\Debug\net10.0\ref\Infrastructure.dll
